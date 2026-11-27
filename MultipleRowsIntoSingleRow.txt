@@ -7,4 +7,4 @@ ID,Product,Sales
 2,Washing machine,5000
 3,Mobile,24000
 3,Refrigerator,3600
-3,Washing machine,16000
+1,Mobile,50000
